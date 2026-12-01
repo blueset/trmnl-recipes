@@ -2,6 +2,10 @@
   <div class="content content--center text--center h--full flex flex--center-y flex--col">
   {{ data | replace: "<img", "<br" | replace: "<h1", "<h1 class=title" }}
   </div>
+{% elsif data == null %}
+  <div class="content content--center text--center h--full flex flex--center-y flex--col">
+  <h1 class="title">computernewb.com is not available.</h1>
+  </div>
 {% else %}
 <div class="inline-flex flex--row-reverse portrait:flex--col h--full w--full">
 <div class="grow portrait:h--0 shrink-0 h--full">
